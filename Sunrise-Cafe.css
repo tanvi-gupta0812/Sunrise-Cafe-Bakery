@@ -1,0 +1,235 @@
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #faf7f2;
+      color: #2b2b2b;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #3e2723;
+      color: #ffffff;
+      text-align: center;
+      padding: 3.5rem 1.5rem 2.5rem;
+    }
+
+    .tagline {
+      display: inline-block;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      color: #d7ccc8;
+      margin-bottom: 0.5rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    header p.subtext {
+      font-size: 1.05rem;
+      color: #efebe9;
+      max-width: 520px;
+      margin: 0 auto 1.2rem;
+    }
+
+    .info-bar {
+      font-size: 0.9rem;
+      color: #bcaaa4;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #ffffff;
+      border-bottom: 1px solid #e0d8ce;
+      padding: 0.75rem 1rem;
+      z-index: 10;
+
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    nav a {
+      color: #3e2723;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 20px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    nav a:hover {
+      background-color: #f1ede6;
+      color: #c47c34;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .menu-section {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      color: #3e2723;
+      text-align: center;
+      margin-bottom: 0.3rem;
+    }
+
+    .section-desc {
+      text-align: center;
+      color: #6d635c;
+      font-style: italic;
+      margin-bottom: 1.75rem;
+      font-size: 0.95rem;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.75rem;
+      justify-content: center;
+    }
+
+    .menu-card {
+      background-color: #ffffff;
+      border: 1px solid #e8e0d5;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+      flex: 1 1 280px;
+      max-width: 340px;
+
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+      border-color: #cfc2b2;
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+      background-color: #ece6de;
+    }
+
+    .card-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.4rem;
+    }
+
+    .item-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #2b2b2b;
+    }
+
+    .item-price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #c47c34;
+      margin-left: 0.5rem;
+    }
+
+    .item-desc {
+      color: #6d635c;
+      font-size: 0.9rem;
+      margin-bottom: 0.85rem;
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .tag-container {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-vegan {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+
+    .badge-gf {
+      background-color: #fff8e1;
+      color: #f57f17;
+    }
+
+    .badge-special {
+      background-color: #ffebee;
+      color: #c62828;
+    }
+
+    footer {
+      background-color: #2b231f;
+      color: #d7ccc8;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      font-size: 0.9rem;
+      margin-top: 3.5rem;
+    }
+
+    footer p {
+      margin-bottom: 0.5rem;
+    }
+
+    footer .copyright {
+      color: #8d7b72;
+      font-size: 0.8rem;
+      margin-top: 1.5rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .menu-card {
+        max-width: 100%;
+      }
+
+      .menu-card img {
+        height: 210px;
+      }
+    }
